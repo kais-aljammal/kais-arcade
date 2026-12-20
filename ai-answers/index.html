@@ -4,6 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
   <meta name="theme-color" content="#03110b"/>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
   <title>AI Oracle 3000 — Kais Arcade</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -18,7 +19,7 @@
       --border: rgba(34, 197, 94, 0.25);
       --gold: #ffcf66;
       --text: #e2fbe8;
-      --muted: #648e70;
+      --muted: #82b390;
       --red: #f43f5e;
       --radius: 22px;
     }
@@ -33,6 +34,7 @@
     }
     button, input { font: inherit; }
     button { cursor: pointer; touch-action: manipulation; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 
     /* CRT Scanline Overlay */
     .scanlines {
@@ -63,16 +65,18 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      min-height: 40px;
       color: var(--green);
       font-size: 11px;
       font-weight: 800;
       letter-spacing: .08em;
       text-transform: uppercase;
       text-decoration: none;
-      padding: 6px 12px;
+      padding: 0 14px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: rgba(34, 197, 94, 0.08);
+      white-space: nowrap;
       transition: .15s ease;
     }
     .back-btn:hover { background: rgba(34, 197, 94, 0.2); }
@@ -104,8 +108,9 @@
       color: var(--gold);
     }
     .sound-btn {
-      width: 34px;
-      height: 34px;
+      min-width: 40px;
+      width: 40px;
+      height: 40px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: rgba(4, 18, 9, 0.6);
@@ -298,12 +303,14 @@
       white-space: nowrap;
     }
     .btn-chip {
-      padding: 6px 12px;
+      min-height: 40px;
+      padding: 0 14px;
       border-radius: 8px;
-      border: 1px solid rgba(34, 197, 94, 0.15);
-      background: rgba(34, 197, 94, 0.04);
-      color: #bbf7d0;
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      background: rgba(34, 197, 94, 0.06);
+      color: #c8f9da;
       font-size: 11px;
+      font-weight: 700;
       white-space: nowrap;
       transition: .14s ease;
     }
@@ -344,7 +351,7 @@
   <!-- Topbar -->
   <header class="topbar">
     <a href="../" class="back-btn">← Kais Arcade</a>
-    <div class="brand-title">🤖 AI ORACLE 3000</div>
+    <h1 class="brand-title">🤖 AI ORACLE 3000</h1>
     <div class="top-right">
       <div class="hud-badge"><span id="arcadeCoinsBadge">🪙 0</span></div>
       <button class="sound-btn" id="soundBtn" title="Toggle Sound">🔊</button>

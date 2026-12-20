@@ -4,6 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
   <meta name="theme-color" content="#0b0e14"/>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
   <title>MyFitnessEx — Kais Arcade</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -35,6 +36,7 @@
     }
     button, input { font: inherit; }
     button { cursor: pointer; touch-action: manipulation; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 
     /* Topbar */
     .topbar {
@@ -54,16 +56,18 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      min-height: 40px;
       color: var(--red);
       font-size: 11px;
       font-weight: 900;
       letter-spacing: .08em;
       text-transform: uppercase;
       text-decoration: none;
-      padding: 6px 12px;
+      padding: 0 14px;
       border-radius: 10px;
       border: 1px solid rgba(255, 92, 102, 0.3);
       background: rgba(255, 92, 102, 0.08);
+      white-space: nowrap;
       transition: .15s ease;
     }
     .back-btn:hover { background: rgba(255, 92, 102, 0.2); }
@@ -95,8 +99,9 @@
       color: var(--gold);
     }
     .sound-btn {
-      width: 36px;
-      height: 36px;
+      min-width: 40px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
       border: 1px solid rgba(255, 255, 255, 0.1);
       background: rgba(16, 20, 30, 0.6);
@@ -290,7 +295,7 @@
     }
     .ex-avatar { font-size: 24px; }
     .ex-name { font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
-    .ex-archetype { font-size: 8px; color: var(--muted); }
+    .ex-archetype { font-size: 10px; color: #b4c0d0; line-height: 1.25; }
 
     /* Food Menu Items */
     .food-card {
@@ -308,8 +313,9 @@
       gap: 8px;
     }
     .btn-food {
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      background: rgba(255, 255, 255, 0.025);
+      min-height: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
       border-radius: 14px;
       padding: 10px 12px;
       display: flex;
@@ -332,17 +338,20 @@
     .food-tools {
       display: flex;
       gap: 8px;
+      flex-wrap: wrap;
       margin-top: 4px;
     }
     .tool-btn {
-      flex: 1;
-      min-height: 38px;
+      flex: 1 1 auto;
+      min-height: 44px;
+      padding: 0 12px;
       border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       background: rgba(255, 255, 255, 0.04);
       color: var(--text);
       font-size: 11px;
       font-weight: 800;
+      white-space: nowrap;
       transition: .15s ease;
     }
     .tool-btn:hover { border-color: var(--text); }
@@ -565,7 +574,7 @@
   <!-- Topbar -->
   <header class="topbar">
     <a href="../" class="back-btn">← Kais Arcade</a>
-    <div class="brand-title">💔 MyFitness<span>Ex</span></div>
+    <h1 class="brand-title">💔 MyFitness<span>Ex</span></h1>
     <div class="top-right">
       <div class="hud-badge"><span id="arcadeCoinsBadge">🪙 0</span></div>
       <button class="sound-btn" id="soundBtn" title="Toggle Sound">🔊</button>
@@ -683,7 +692,7 @@
 
           <div class="food-tools">
             <button class="tool-btn" id="btnCustomFood">+ Random Panic Snack</button>
-            <button class="tool-btn btn-trigger-9pm" id="btnFastForward">Fast-Forward to 9:00 PM ⏰</button>
+            <button class="tool-btn btn-trigger-9pm" id="btnFastForward">Fast-Forward 9 PM ⏰</button>
             <button class="tool-btn" id="btnResetDay" style="color:var(--muted)">Reset Day</button>
           </div>
         </div>
