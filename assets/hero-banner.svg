@@ -1,46 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Kais Arcade — Tiny Games, Huge Drama">
-  <rect width="1200" height="420" fill="#0a0a0a"/>
-  <g transform="translate(60,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
-    <line x1="0" y1="-10" x2="22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
-    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
-    <text x="32" y="-6">STATIC WEB ARCADE  ·  7 GAMES  ·  STRICT CSP</text>
-  </g>
-  <g transform="translate(1140,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#f5efe0" text-anchor="end">
-    <line x1="0" y1="-10" x2="-22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
-    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
-    <text x="-32" y="-6">N° MMXXVI / 006</text>
-  </g>
-  <line x1="60" y1="96" x2="60" y2="324" stroke="#d62828" stroke-width="3"/>
-  <g font-family="'Bodoni Moda', 'Playfair Display', Georgia, serif" font-weight="900" fill="#f5efe0">
-    <text x="92" y="200" font-size="112" letter-spacing="-4">Kais</text>
-    <text x="92" y="288" font-size="112" letter-spacing="-4" fill="#d62828">Arcade.</text>
-  </g>
-  <!-- Die / geometric game emblem -->
-  <g transform="translate(960,196)">
-    <g>
-      <rect x="-74" y="-74" width="148" height="148" rx="18" fill="#111114" stroke="#f5efe0" stroke-width="2"/>
-      <circle cx="-34" cy="-34" r="11" fill="#f5efe0"/>
-      <circle cx="34" cy="-34" r="11" fill="#f5efe0"/>
-      <circle cx="0" cy="0" r="13" fill="#d62828"/>
-      <circle cx="-34" cy="34" r="11" fill="#f5efe0"/>
-      <circle cx="34" cy="34" r="11" fill="#f5efe0"/>
-      <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="8s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Kais Arcade — Tiny games, huge drama">
+  <defs>
+    <radialGradient id="ka-lime" cx="18%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#A3FF12" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A3FF12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ka-mag" cx="85%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF2E93" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ka-cyan" cx="72%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ka-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A3FF12"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#FF2E93"/>
+    </linearGradient>
+    <pattern id="ka-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#FFFFFF" fill-opacity="0.025"/>
+    </pattern>
+    <pattern id="ka-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="#0B0C10" stroke="url(#ka-border)" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="436" rx="19" fill="url(#ka-grid)"/>
+  <rect x="2" y="2" width="1196" height="436" rx="19" fill="url(#ka-lime)"/>
+  <rect x="2" y="2" width="1196" height="436" rx="19" fill="url(#ka-mag)"/>
+  <rect x="2" y="2" width="1196" height="436" rx="19" fill="url(#ka-cyan)"/>
+  <rect x="2" y="2" width="1196" height="436" rx="19" fill="url(#ka-scan)"/>
+
+  <!-- Top HUD bar -->
+  <g transform="translate(52, 34)">
+    <rect x="0" y="0" width="212" height="32" rx="8" fill="#14161D" stroke="#2D3140" stroke-width="1"/>
+    <circle cx="16" cy="16" r="5" fill="#A3FF12"/>
+    <text x="30" y="20.5" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#E2E8F0">INSERT COIN · FREE PLAY</text>
+
+    <g transform="translate(744, 0)">
+      <rect x="0" y="0" width="106" height="32" rx="8" fill="#14161D" stroke="#FFB800" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="53" y="20.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#FFB800">7 GAMES</text>
+
+      <rect x="116" y="0" width="106" height="32" rx="8" fill="#14161D" stroke="#00E5FF" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="169" y="20.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#00E5FF">0 BACKEND</text>
+
+      <rect x="232" y="0" width="120" height="32" rx="8" fill="#14161D" stroke="#A3FF12" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="292" y="20.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#A3FF12">15/15 CSP OK</text>
     </g>
-    <circle r="108" fill="none" stroke="#d62828" stroke-width="1" stroke-dasharray="2 5" opacity="0.7">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="50s" repeatCount="indefinite"/>
-    </circle>
   </g>
-  <line x1="92" y1="308" x2="828" y2="308" stroke="#2a2a2f" stroke-width="0.8"/>
-  <text x="828" y="324" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" fill="#8e8e93" letter-spacing="3">— TINY GAMES · HUGE DRAMA · ZERO BACKEND</text>
-  <line x1="60" y1="360" x2="1140" y2="360" stroke="#2a2a2f" stroke-width="0.7"/>
-  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
-    <text x="60" y="382">HTML  /  VANILLA JS  /  WEB AUDIO  /  15 SECURITY TESTS</text>
-    <text x="1140" y="382" text-anchor="end" fill="#d62828">KAIS-ARCADE.VERCEL.APP  &gt;</text>
+
+  <!-- Main marquee title left -->
+  <g transform="translate(52, 134)">
+    <text x="0" y="0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#FF2E93" letter-spacing="0.16em">KAIS-ARCADE.VERCEL.APP</text>
+    <text x="0" y="72" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="78" font-weight="900" fill="#FFFFFF" letter-spacing="-0.04em">KAIS</text>
+    <text x="0" y="140" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="78" font-weight="900" fill="#A3FF12" letter-spacing="-0.04em">ARCADE</text>
+    <text x="2" y="182" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#F1F5F9">Tiny games. <tspan fill="#FF2E93">Huge drama.</tspan></text>
+    <text x="2" y="214" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" fill="#94A3B8">Seven satirical browser experiments with unified XP, coins, Web Audio SFX &amp; strict CSP.</text>
+
+    <!-- XP bar -->
+    <g transform="translate(0, 238)">
+      <rect x="0" y="0" width="380" height="14" rx="7" fill="#171923" stroke="#2B3042" stroke-width="1"/>
+      <rect x="2" y="2" width="318" height="10" rx="5" fill="#A3FF12"/>
+      <text x="394" y="11" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11" font-weight="700" fill="#A3FF12">LVL 99 · 9,420 XP</text>
+    </g>
   </g>
-  <g stroke="#52525a" stroke-width="0.7" fill="none">
-    <g transform="translate(28,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(1172,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(28,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(1172,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
+
+  <!-- Right floating emblem tiles (2x2 arcade cabinet matrix) -->
+  <g transform="translate(744, 114)">
+    <!-- Dice tile -->
+    <rect x="0" y="0" width="190" height="126" rx="16" fill="#12211B" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="22" y="20" width="44" height="44" rx="10" fill="#F8FAFC"/>
+    <circle cx="34" cy="32" r="4" fill="#0B0C10"/>
+    <circle cx="54" cy="32" r="4" fill="#0B0C10"/>
+    <circle cx="44" cy="42" r="4" fill="#0B0C10"/>
+    <circle cx="34" cy="52" r="4" fill="#0B0C10"/>
+    <circle cx="54" cy="52" r="4" fill="#0B0C10"/>
+    <text x="22" y="88" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#6EE7B7">GREED DICE</text>
+    <text x="22" y="106" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">CASINO · 6 MODES</text>
+
+    <!-- Red button tile -->
+    <rect x="210" y="0" width="190" height="126" rx="16" fill="#231218" stroke="#EF4444" stroke-width="1.5"/>
+    <circle cx="256" cy="44" r="24" fill="#450A0A" stroke="#EF4444" stroke-width="1.5"/>
+    <circle cx="256" cy="42" r="18" fill="#EF4444"/>
+    <ellipse cx="250" cy="35" rx="7" ry="4" fill="#FCA5A5" fill-opacity="0.55"/>
+    <text x="232" y="88" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#FCA5A5">THE BUTTON</text>
+    <text x="232" y="106" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">CHAOS · GLITCHES</text>
+
+    <!-- Terminal Oracle tile -->
+    <rect x="0" y="146" width="190" height="126" rx="16" fill="#0B1B12" stroke="#22C55E" stroke-width="1.5"/>
+    <rect x="22" y="166" width="60" height="40" rx="8" fill="#052E16" stroke="#22C55E" stroke-width="1.2"/>
+    <text x="32" y="191" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="16" font-weight="800" fill="#4ADE80">&gt;_</text>
+    <text x="22" y="232" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#86EFAC">AI ORACLE 3K</text>
+    <text x="22" y="250" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">TERMINAL · ROASTS</text>
+
+    <!-- Life Clock tile -->
+    <rect x="210" y="146" width="190" height="126" rx="16" fill="#0D1926" stroke="#00E5FF" stroke-width="1.5"/>
+    <circle cx="254" cy="186" r="22" fill="none" stroke="#00E5FF" stroke-width="2.5"/>
+    <line x1="254" y1="186" x2="254" y2="173" stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="254" y1="186" x2="265" y2="191" stroke="#FFB800" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="254" cy="186" r="2.5" fill="#FFFFFF"/>
+    <text x="232" y="232" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#67E8F9">LIFE CLOCK</text>
+    <text x="232" y="250" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10.5" fill="#94A3B8">COSMIC TELEMETRY</text>
   </g>
 </svg>
